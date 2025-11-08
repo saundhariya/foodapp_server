@@ -3,7 +3,7 @@ import mongoose from 'mongoose';
 export const connectDB = async () => {
   await mongoose
     .connect(
-      "mongodb+srv://yellowmaticsgit_db_user:gokulmanoj_db@cluster0.qnxwbh5.mongodb.net/?appName=Cluster0"
+    "mongodb+srv://saundhariyar_db_user:foodapp@cluster0.j63umtz.mongodb.net/?appName=Cluster0"
     )
     .then(() => console.log('DB Connected'));
 };
